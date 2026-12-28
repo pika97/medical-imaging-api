@@ -1,6 +1,5 @@
-# Medical Imaging API
-
-A REST API for managing medical imaging scan records and predictions.
+# Medical Imaging
+A REST API for managing MRI, CT and PET scan records and AI predictions.
 
 ## Planned Features
 
