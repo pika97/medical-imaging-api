@@ -1,6 +1,6 @@
 # Medical Imaging API
 
-A Python project for managing medical imaging scan records.
+A medical imaging scan management system for MRI, CT and PET records.
 
 ## Planned Features
 
