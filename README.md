@@ -8,3 +8,13 @@ A REST API for managing MRI, CT and PET scan records and AI predictions.
 - REST API endpoints
 - JSON-based data storage
 - Automated tests
+
+## Scan Metadata
+
+Each scan record should include:
+
+- Scan ID
+- Patient ID
+- Scan modality
+- Scan date
+- Scan status
